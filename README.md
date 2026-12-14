@@ -6,7 +6,7 @@
 
 <p align="center">Connect your coding agent to <a href="https://speckeel.trugraph.io">SpecKeel</a>: your project's specs, decisions and rules as reviewed records. You approve from your phone, and agents build only from what you approved.</p>
 
-This repository holds only the plugin manifests. It adds one thing to your agent: SpecKeel's remote MCP server at `https://speckeel.trugraph.io/mcp`. The first time the agent uses it, a SpecKeel page opens in your browser; sign in with GitHub, pick a project and tap **Allow**. There is nothing to install and no token to paste.
+This repository holds only the plugin manifests. It adds one thing to your agent: SpecKeel's remote MCP server at `https://speckeel.trugraph.io/mcp`. The first time the agent uses it, a SpecKeel page opens in your browser; sign in with GitHub, leave checked every project this agent may use, and tap **Allow**. Add or remove projects later from **Agent connections** in SpecKeel. There is nothing to install and no token to paste.
 
 ## Install
 
@@ -58,6 +58,8 @@ Settings, Connectors, **Add custom connector**, and paste `https://speckeel.trug
 | `kb_create`, `kb_update` | Draft records; the body must match its kind's schema |
 | `kb_propose_change` | Propose a change to an approved record |
 | `kb_submit` | Send a draft for human review |
+| `kb_withdraw` | Take back your own draft, with a reason. It stays in the history as rejected. It is not deleted. |
+| `kb_projects` | List the projects this connection may work in. When there is more than one, pass `project` on every other call. |
 | `kb_link`, `kb_log`, `kb_record_run` | Link records, log work, report scenario test runs |
 
 There is no approve tool. Approving, sending back and deciding are for people only, and the server enforces it.
