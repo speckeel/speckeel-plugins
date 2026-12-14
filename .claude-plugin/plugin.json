@@ -1,0 +1,20 @@
+{
+  "name": "speckeel",
+  "description": "Connect Claude Code to SpecKeel: reviewed specs, decisions and rules that agents build from, approved by humans.",
+  "version": "0.1.0",
+  "author": {
+    "name": "SpecKeel",
+    "url": "https://speckeel.trugraph.io"
+  },
+  "homepage": "https://speckeel.trugraph.io",
+  "repository": "https://github.com/speckeel/speckeel-plugins",
+  "license": "MIT",
+  "keywords": [
+    "specs",
+    "requirements",
+    "decisions",
+    "governance",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://speckeel.trugraph.io/docs/privacy/"
+}

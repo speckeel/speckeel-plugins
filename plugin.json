@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "speckeel",
+  "version": "0.1.0",
+  "description": "Connect your agent to SpecKeel: reviewed specs, decisions and rules that agents build from, approved by humans.",
+  "author": {
+    "name": "SpecKeel",
+    "url": "https://speckeel.trugraph.io"
+  },
+  "homepage": "https://speckeel.trugraph.io",
+  "repository": "https://github.com/speckeel/speckeel-plugins",
+  "license": "MIT",
+  "keywords": ["specs", "requirements", "decisions", "governance", "mcp", "agents"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SpecKeel",
+        "shortDescription": "Reviewed specs for agents",
+        "longDescription": "SpecKeel keeps a project's specs, decisions and rules as typed records that a human reviews. Your agent asks SpecKeel for a briefing before a task, builds only from approved records, and drafts a decision or a gap instead of guessing. People review and approve drafts on the SpecKeel site, including from a phone.",
+        "developerName": "SpecKeel",
+        "category": "Developer Tools",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://speckeel.trugraph.io",
+        "privacyPolicyURL": "https://speckeel.trugraph.io/docs/privacy/",
+        "termsOfServiceURL": "https://speckeel.trugraph.io/docs/terms/",
+        "defaultPrompt": [
+          "Get a SpecKeel briefing before you start this task.",
+          "Draft SpecKeel scenarios for the feature I just described."
+        ],
+        "brandColor": "#233D5D",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

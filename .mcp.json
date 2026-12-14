@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "speckeel": {
+      "type": "http",
+      "url": "https://speckeel.trugraph.io/mcp"
+    }
+  }
+}

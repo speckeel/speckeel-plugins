@@ -1,0 +1,17 @@
+{
+  "name": "speckeel",
+  "owner": {
+    "name": "SpecKeel"
+  },
+  "metadata": {
+    "description": "SpecKeel plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "speckeel",
+      "source": "./",
+      "description": "Connect Claude Code to SpecKeel's reviewed specs, decisions and rules.",
+      "version": "0.1.0"
+    }
+  ]
+}
