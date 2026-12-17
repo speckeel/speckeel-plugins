@@ -6,6 +6,12 @@
 
 <p align="center">Connect your coding agent to <a href="https://speckeel.trugraph.io">SpecKeel</a>: your project's specs, decisions and rules as reviewed records. You approve from your phone, and agents build only from what you approved.</p>
 
+<p align="center">
+  <a href="https://speckeel.trugraph.io/?from=readme-plugins#demo"><img src="assets/demo-poster.jpg" alt="Play the 55-second SpecKeel demo: an agent drafts spec cards, you approve them on your phone, and it builds what you approved" width="320"></a>
+</p>
+
+<p align="center"><a href="https://speckeel.trugraph.io/?from=readme-plugins#demo"><strong>▶ Watch the 55-second demo</strong></a></p>
+
 This repository holds only the plugin manifests. It adds one thing to your agent: SpecKeel's remote MCP server at `https://speckeel.trugraph.io/mcp`. The first time the agent uses it, a SpecKeel page opens in your browser; sign in with GitHub, leave checked every project this agent may use, and tap **Allow**. Add or remove projects later from **Agent connections** in SpecKeel. There is nothing to install and no token to paste.
 
 ## Install
